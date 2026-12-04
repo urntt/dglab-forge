@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.0+1.8.9] - 2026-12-04
+
 ### Added
 
 - Port [dglab](https://github.com/urntt/dglab) `1.1.0+26.3` to Minecraft 1.8.9 with Forge: damage and death drive the strength of a DG-LAB Coyote 3.0 through the DG-LAB app's socket control mode, with the hold, decay, low health floor, output multiplier, waveforms and waveform editor, two-player mode, strength HUD, connection state in the pause menu, key bindings, `/dglab` command, and configuration screens of dglab, in English and Simplified Chinese.
