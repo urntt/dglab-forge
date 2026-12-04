@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "dglab",
+    "name": "dglab",
+    "description": "Reflects in-game experiences to DG-LAB devices.",
+    "version": "${version}",
+    "mcversion": "${minecraft_version}",
+    "url": "https://github.com/urntt/dglab-forge",
+    "updateUrl": "",
+    "authorList": ["urntt"],
+    "credits": "",
+    "logoFile": "assets/dglab/icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
